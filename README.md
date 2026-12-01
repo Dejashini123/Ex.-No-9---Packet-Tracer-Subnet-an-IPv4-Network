@@ -1,5 +1,5 @@
 # Ex. No: 9 - Packet Tracer: Subnet an IPv4 Network
-# Date: ___________
+# Date: 1.12.2026
 ________________________________________ <br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -21,6 +21,8 @@ ________________________________________
 ________________________________________<br>
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing CustomerRouter → LAN-A Switch → PC-A, CustomerRouter → LAN-B Switch → PC-B, and ISP side with Router, Switch, Workstation, Server, and Serial link.)<br>
+<img width="1911" height="1137" alt="image" src="https://github.com/user-attachments/assets/372d1f31-d66f-4464-b254-48af78b66980" />
+
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -94,8 +96,18 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
+<img width="1913" height="1142" alt="image" src="https://github.com/user-attachments/assets/9f7e9139-a6ba-40d5-aeb0-9a7abad7df72" />
+
 •	show ip route<br>
+<img width="1917" height="1131" alt="image" src="https://github.com/user-attachments/assets/ab43c9a2-1c7e-4414-9bf6-e5a28687f277" />
+
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
+<img width="1918" height="1140" alt="image" src="https://github.com/user-attachments/assets/4a9abccc-7e10-4d4a-9898-16a0f5e7a2e3" />
+<img width="1918" height="1138" alt="image" src="https://github.com/user-attachments/assets/75105ec0-a1bb-4c81-8a85-5c47589a5660" />
+
+
+<img width="1917" height="1135" alt="image" src="https://github.com/user-attachments/assets/7501dede-9adf-4b8c-855a-ebf9d664e90c" />
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
